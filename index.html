@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File Cleaner Tool | CSV & Excel Cleaner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📁 File Cleaner Tool</h1>
+        <p>Upload CSV or Excel file - Remove empty rows and extra spaces</p>
+
+        <div class="upload-box">
+            <input type="file" id="fileInput" accept=".csv,.xlsx,.xls">
+            <button id="cleanBtn">Clean File</button>
+        </div>
+
+        <div id="preview"></div>
+        <div id="downloadBox" style="display:none;">
+            <button id="downloadBtn">⬇ Download Cleaned File</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
